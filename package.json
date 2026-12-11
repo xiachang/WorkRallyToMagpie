@@ -1,7 +1,7 @@
 {
   "name": "opencode-workrally-auth",
   "version": "0.1.0",
-  "description": "Magpie / OpenCode provider plugin: WorkRally desktop built-in models via browser sign-in",
+  "description": "Magpie / OpenCode provider plugin: WorkRally desktop's built-in chat models (Hunyuan, DeepSeek, Doubao, GLM, MiniMax) through a browser sign-in, no API key",
   "type": "module",
   "main": "./index.mjs",
   "files": [
